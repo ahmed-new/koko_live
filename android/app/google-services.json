@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "984442222298",
+    "project_id": "kikolive-4e173",
+    "storage_bucket": "kikolive-4e173.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984442222298:android:5ff166948ec72f9da557e3",
+        "android_client_info": {
+          "package_name": "com.kikolive.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "984442222298-alj0j5rlr50kfe10ju4ijtddpe2qq0lc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kikolive.app",
+            "certificate_hash": "5fb4863d9639495b82fab80b62e17051f2020596"
+          }
+        },
+        {
+          "client_id": "984442222298-abps2noceaaej5pbu0fpctuvp8dfcnko.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiG6jRe0xYcohOLSq-h-MoiLW21Q-TLyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "984442222298-abps2noceaaej5pbu0fpctuvp8dfcnko.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
